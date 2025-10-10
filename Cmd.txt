@@ -1,0 +1,64 @@
+Microsoft Windows [versão 10.0.19045.6093]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\Admin>cd projetomvc
+
+C:\Users\Admin\projetomvc>composer init
+Composer could not detect the root package (admin/projetomvc) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+
+
+  Welcome to the Composer config generator
+
+
+
+This command will guide you through creating your composer.json config.
+
+Package name (<vendor>/<name>) [admin/projetomvc]:
+Description []:
+Author [n to skip]:
+Invalid author string.  Must be in the formats: Jane Doe or John Smith <john@example.com>
+Author [n to skip]:
+Invalid author string.  Must be in the formats: Jane Doe or John Smith <john@example.com>
+Author [n to skip]: n
+Minimum Stability []:
+Package Type (e.g. library, project, metapackage, composer-plugin) []:
+License []:
+
+Define your dependencies.
+
+Would you like to define your dependencies (require) interactively [yes]?
+Search for a package:
+Would you like to define your dev dependencies (require-dev) interactively [yes]?
+Search for a package:
+Add PSR-4 autoload mapping? Maps namespace "Admin\Projetomvc" to the entered relative path. [src/, n to skip]:
+
+{
+    "name": "admin/projetomvc",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Projetomvc\\": "src/"
+        }
+    },
+    "require": {}
+}
+
+Do you confirm generation [yes]?
+Composer could not detect the root package (admin/projetomvc) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Generating autoload files
+Generated autoload files
+PSR-4 autoloading configured. Use "namespace Admin\Projetomvc;" in src/
+Include the Composer autoloader with: require 'vendor/autoload.php';
+
+C:\Users\Admin\projetomvc> localhost:8000 -t src
+A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta.
+
+C:\Users\Admin\projetomvc>localhost:8000 /-t src
+A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta.
+
+C:\Users\Admin\projetomvc>php -S localhost:8000 -t src
+[Thu Oct  9 22:03:26 2025] PHP 8.4.3 Development Server (http://localhost:8000) started
+
+C:\Users\Admin\projetomvc>php -S localhost:5500 -t src
+[Thu Oct  9 22:08:35 2025] PHP 8.4.3 Development Server (http://localhost:5500) started
+[Thu Oct  9 22:11:51 2025] [::1]:50925 Accepted
+[Thu Oct  9 22:11:51 2025] [::1]:50926 Accepted
